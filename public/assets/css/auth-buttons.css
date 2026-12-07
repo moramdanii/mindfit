@@ -1,0 +1,36 @@
+.header {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3) !important;
+}
+
+.btn-outline-primary:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #0d6efd 0%, #0099ff 100%) !important;
+    border-color: transparent !important;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.2) !important;
+}
+
+/* Logo hover effect */
+.logo img {
+    transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+    transform: scale(1.05);
+}
+
+/* Make auth buttons responsive */
+@media (max-width: 768px) {
+    .header .btn {
+        padding: 0.5rem 1rem !important;
+    }
+    .header .btn i {
+        margin-right: 0.25rem !important;
+    }
+}

@@ -1,0 +1,208 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class ZodiacSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        $zodiacs = [
+            [
+                'name' => 'Aries',
+                'symbol' => '♈',
+                'start_month' => 3,
+                'start_day' => 21,
+                'end_month' => 4,
+                'end_day' => 19,
+                'element' => 'Fire',
+                'description' => 'Aries adalah zodiak pertama yang melambangkan awal, energi, dan kepemimpinan. Orang Aries dikenal sebagai perintis yang berani dan penuh semangat.',
+                'characteristics' => 'Berani, percaya diri, optimis, jujur, penuh gairah, dan memiliki jiwa kepemimpinan yang kuat.',
+                'strengths' => 'Berani mengambil risiko, energik, antusias, percaya diri, dan determinasi tinggi.',
+                'weaknesses' => 'Impulsif, tidak sabar, agresif, egois, dan terkadang terlalu kompetitif.',
+                'lucky_color' => 'Merah',
+                'lucky_number' => '1, 9',
+            ],
+            [
+                'name' => 'Taurus',
+                'symbol' => '♉',
+                'start_month' => 4,
+                'start_day' => 20,
+                'end_month' => 5,
+                'end_day' => 20,
+                'element' => 'Earth',
+                'description' => 'Taurus adalah zodiak yang melambangkan stabilitas, ketekunan, dan kesetiaan. Orang Taurus sangat menghargai keamanan dan kenyamanan.',
+                'characteristics' => 'Dapat diandalkan, sabar, praktis, setia, bertanggung jawab, dan stabil.',
+                'strengths' => 'Pekerja keras, dapat dipercaya, tekun, dan memiliki dedikasi tinggi.',
+                'weaknesses' => 'Keras kepala, posesif, tidak fleksibel, dan terlalu materialistis.',
+                'lucky_color' => 'Hijau, Pink',
+                'lucky_number' => '2, 6',
+            ],
+            [
+                'name' => 'Gemini',
+                'symbol' => '♊',
+                'start_month' => 5,
+                'start_day' => 21,
+                'end_month' => 6,
+                'end_day' => 20,
+                'element' => 'Air',
+                'description' => 'Gemini adalah zodiak yang melambangkan komunikasi, adaptabilitas, dan kecerdasan. Orang Gemini terkenal dengan sifat sosial dan rasa ingin tahu yang tinggi.',
+                'characteristics' => 'Ramah, komunikatif, adaptif, cerdas, penuh rasa ingin tahu, dan versatile.',
+                'strengths' => 'Mudah beradaptasi, pandai berkomunikasi, cepat belajar, dan berpikiran terbuka.',
+                'weaknesses' => 'Tidak konsisten, gelisah, indecisive, dan terlalu banyak bicara.',
+                'lucky_color' => 'Kuning',
+                'lucky_number' => '5, 7',
+            ],
+            [
+                'name' => 'Cancer',
+                'symbol' => '♋',
+                'start_month' => 6,
+                'start_day' => 21,
+                'end_month' => 7,
+                'end_day' => 22,
+                'element' => 'Water',
+                'description' => 'Cancer adalah zodiak yang melambangkan emosi, intuisi, dan kepedulian. Orang Cancer sangat peduli dengan keluarga dan orang-orang terdekat.',
+                'characteristics' => 'Sensitif, intuitif, protektif, penuh kasih sayang, dan emosional.',
+                'strengths' => 'Loyal, empati tinggi, imajinatif, dan sangat peduli terhadap orang lain.',
+                'weaknesses' => 'Moody, terlalu sensitif, mudah tersinggung, dan posesif.',
+                'lucky_color' => 'Putih, Perak',
+                'lucky_number' => '2, 7',
+            ],
+            [
+                'name' => 'Leo',
+                'symbol' => '♌',
+                'start_month' => 7,
+                'start_day' => 23,
+                'end_month' => 8,
+                'end_day' => 22,
+                'element' => 'Fire',
+                'description' => 'Leo adalah zodiak yang melambangkan kepemimpinan, kreativitas, dan kepercayaan diri. Orang Leo memiliki karisma yang kuat dan suka menjadi pusat perhatian.',
+                'characteristics' => 'Percaya diri, kreatif, murah hati, karismatik, dan memiliki jiwa kepemimpinan.',
+                'strengths' => 'Berani, penuh gairah, loyal, dan memiliki harga diri yang tinggi.',
+                'weaknesses' => 'Arogan, keras kepala, egois, dan terlalu dramatis.',
+                'lucky_color' => 'Emas, Oranye',
+                'lucky_number' => '1, 4',
+            ],
+            [
+                'name' => 'Virgo',
+                'symbol' => '♍',
+                'start_month' => 8,
+                'start_day' => 23,
+                'end_month' => 9,
+                'end_day' => 22,
+                'element' => 'Earth',
+                'description' => 'Virgo adalah zodiak yang melambangkan kesempurnaan, analitis, dan kepraktisan. Orang Virgo sangat detail dan perfeksionis.',
+                'characteristics' => 'Analitis, pekerja keras, praktis, perfeksionis, dan sangat memperhatikan detail.',
+                'strengths' => 'Terorganisir, dapat diandalkan, teliti, dan efisien.',
+                'weaknesses' => 'Terlalu kritis, worry, perfeksionis berlebihan, dan keras pada diri sendiri.',
+                'lucky_color' => 'Abu-abu, Coklat',
+                'lucky_number' => '5, 14',
+            ],
+            [
+                'name' => 'Libra',
+                'symbol' => '♎',
+                'start_month' => 9,
+                'start_day' => 23,
+                'end_month' => 10,
+                'end_day' => 22,
+                'element' => 'Air',
+                'description' => 'Libra adalah zodiak yang melambangkan keseimbangan, harmoni, dan keadilan. Orang Libra sangat menghargai kedamaian dan keindahan.',
+                'characteristics' => 'Diplomatis, adil, sosial, kooperatif, dan menghargai keindahan.',
+                'strengths' => 'Adil, damai, kooperatif, dan pandai bersosialisasi.',
+                'weaknesses' => 'Indecisive, menghindari konfrontasi, people-pleaser, dan terkadang superfisial.',
+                'lucky_color' => 'Biru, Pink',
+                'lucky_number' => '6, 9',
+            ],
+            [
+                'name' => 'Scorpio',
+                'symbol' => '♏',
+                'start_month' => 10,
+                'start_day' => 23,
+                'end_month' => 11,
+                'end_day' => 21,
+                'element' => 'Water',
+                'description' => 'Scorpio adalah zodiak yang melambangkan intensitas, transformasi, dan misteri. Orang Scorpio memiliki kepribadian yang kuat dan penuh gairah.',
+                'characteristics' => 'Intens, passionate, misterius, setia, dan punya intuisi kuat.',
+                'strengths' => 'Berani, resourceful, setia, passionate, dan determinasi tinggi.',
+                'weaknesses' => 'Cemburu, manipulatif, obsesif, dan sulit memaafkan.',
+                'lucky_color' => 'Merah Maroon, Hitam',
+                'lucky_number' => '8, 11',
+            ],
+            [
+                'name' => 'Sagittarius',
+                'symbol' => '♐',
+                'start_month' => 11,
+                'start_day' => 22,
+                'end_month' => 12,
+                'end_day' => 21,
+                'element' => 'Fire',
+                'description' => 'Sagittarius adalah zodiak yang melambangkan kebebasan, petualangan, dan optimisme. Orang Sagittarius suka menjelajah dan mencari kebenaran.',
+                'characteristics' => 'Optimis, petualang, jujur, filosofis, dan suka kebebasan.',
+                'strengths' => 'Murah hati, idealis, humoris, dan punya sense of humor tinggi.',
+                'weaknesses' => 'Tidak sabar, terlalu blunt, tidak taktis, dan tidak konsisten.',
+                'lucky_color' => 'Ungu',
+                'lucky_number' => '3, 9',
+            ],
+            [
+                'name' => 'Capricorn',
+                'symbol' => '♑',
+                'start_month' => 12,
+                'start_day' => 22,
+                'end_month' => 1,
+                'end_day' => 19,
+                'element' => 'Earth',
+                'description' => 'Capricorn adalah zodiak yang melambangkan ambisi, disiplin, dan tanggung jawab. Orang Capricorn sangat fokus pada tujuan dan kesuksesan.',
+                'characteristics' => 'Ambisius, disiplin, bertanggung jawab, praktis, dan sabar.',
+                'strengths' => 'Pekerja keras, determinasi tinggi, self-control, dan manajemen waktu baik.',
+                'weaknesses' => 'Pesimis, keras kepala, terlalu serius, dan workaholic.',
+                'lucky_color' => 'Hitam, Coklat',
+                'lucky_number' => '4, 8',
+            ],
+            [
+                'name' => 'Aquarius',
+                'symbol' => '♒',
+                'start_month' => 1,
+                'start_day' => 20,
+                'end_month' => 2,
+                'end_day' => 18,
+                'element' => 'Air',
+                'description' => 'Aquarius adalah zodiak yang melambangkan inovasi, independensi, dan humanitarianisme. Orang Aquarius visioner dan suka berpikir out of the box.',
+                'characteristics' => 'Inovatif, independen, humanitarian, intelektual, dan original.',
+                'strengths' => 'Progresif, original, humaniter, dan independent thinker.',
+                'weaknesses' => 'Detached, temperamental, tidak bisa kompromi, dan terlalu idealis.',
+                'lucky_color' => 'Biru Elektrik, Turquoise',
+                'lucky_number' => '4, 7',
+            ],
+            [
+                'name' => 'Pisces',
+                'symbol' => '♓',
+                'start_month' => 2,
+                'start_day' => 19,
+                'end_month' => 3,
+                'end_day' => 20,
+                'element' => 'Water',
+                'description' => 'Pisces adalah zodiak yang melambangkan intuisi, kreativitas, dan empati. Orang Pisces sangat sensitif dan memiliki imajinasi yang kaya.',
+                'characteristics' => 'Empati, intuitif, artistic, gentle, dan penuh kasih sayang.',
+                'strengths' => 'Compassionate, artistic, wise, dan gentle.',
+                'weaknesses' => 'Terlalu sensitif, escapist, over-trusting, dan mudah menjadi korban.',
+                'lucky_color' => 'Lavender, Sea Green',
+                'lucky_number' => '3, 9',
+            ],
+        ];
+
+        foreach ($zodiacs as $zodiac) {
+            // Check if zodiac already exists
+            $existing = DB::table('zodiacs')->where('name', $zodiac['name'])->exists();
+
+            if (!$existing) {
+                DB::table('zodiacs')->insert($zodiac);
+            }
+        }
+    }
+}

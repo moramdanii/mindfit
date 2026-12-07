@@ -1,0 +1,220 @@
+/* Write your custom CSS here */
+
+/* Responsive styles for mobile and tablet */
+
+/* Base header styles */
+.page-header .navbar {
+    padding: 0.5rem 1rem;
+}
+
+.page-header .navbar-nav {
+    flex-direction: row;
+}
+
+.page-header .nav-item {
+    margin-right: 0.5rem;
+}
+
+/* Logo styling */
+.page-header .logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -50px;
+}
+
+.page-header .logo-image {
+    height: 170px;
+    max-height: 170px;
+    width: auto;
+}
+
+.page-header .d-flex.align-items-center img {
+    height: auto;
+    max-height: 120px;
+}
+
+/* Tablet and below */
+@media (max-width: 992px) {
+    .page-header .navbar {
+        flex-wrap: wrap;
+        padding: 0.5rem;
+    }
+
+    .page-header #leftNav {
+        order: 1;
+        flex: 0 0 auto;
+    }
+
+    .page-header #headerNav {
+        order: 3;
+        flex: 0 0 auto;
+    }
+
+    .page-header .logo-container {
+        order: 2;
+        flex: 1 1 auto;
+        justify-content: center !important;
+        margin-left: 0 !important;
+        margin: 0.5rem 0;
+    }
+
+    .page-header .logo-image {
+        max-height: 80px !important;
+        height: 80px !important;
+    }
+
+    .page-header .d-flex.align-items-center {
+        order: 2;
+        flex: 1 1 auto;
+        justify-content: center !important;
+        margin-left: 0 !important;
+        margin: 0.5rem 0;
+    }
+
+    .page-header .d-flex.align-items-center img {
+        max-height: 80px !important;
+        height: 80px !important;
+    }
+
+    .page-header .navbar-nav .nav-item .nav-link {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 768px) {
+    .page-header .navbar {
+        padding: 0.3rem;
+    }
+
+    .page-header #navbarNav {
+        flex: 0 0 auto;
+    }
+
+    .page-header #leftNav li:not(:first-child) {
+        display: none; /* Show only sidebar toggle */
+    }
+
+    .page-header .logo-container {
+        flex: 1 1 auto;
+        justify-content: center !important;
+        margin-left: 0 !important;
+    }
+
+    .page-header .logo-image {
+        max-height: 60px !important;
+        height: 60px !important;
+    }
+
+    .page-header .d-flex.align-items-center {
+        flex: 1 1 auto;
+        justify-content: center !important;
+    }
+
+    .page-header .d-flex.align-items-center img {
+        max-height: 60px !important;
+        height: 60px !important;
+    }
+
+    .page-header .profile-dropdown img {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* Make stat cards full width on mobile */
+    .stat-widget {
+        margin-bottom: 1rem;
+    }
+
+    .card-title {
+        font-size: 1rem;
+    }
+
+    .stat-widget h2 {
+        font-size: 1.5rem;
+    }
+
+    .stat-widget p {
+        font-size: 0.875rem;
+    }
+
+    /* Dashboard welcome text */
+    .row h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 576px) {
+    .page-header .navbar {
+        padding: 0.25rem 0.5rem;
+    }
+
+    .page-header .logo-image {
+        max-height: 50px !important;
+        height: 50px !important;
+    }
+
+    .page-header .d-flex.align-items-center img {
+        max-height: 50px !important;
+        height: 50px !important;
+    }
+
+    .page-header #leftNav .nav-link {
+        padding: 0.25rem 0.5rem;
+    }
+
+    .page-header .profile-dropdown img {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* Dashboard cards */
+    .col-xl-3, .col-xl-4 {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+
+    .card {
+        margin-bottom: 0.75rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    /* Welcome text */
+    .row h2 {
+        font-size: 1.25rem;
+    }
+}
+
+/* Ensure navbar items don't wrap on desktop */
+@media (min-width: 993px) {
+    .page-header #navbarNav {
+        display: block !important;
+    }
+
+    .page-header #leftNav li {
+        display: block !important;
+    }
+}
+
+/* Fix for logo container */
+.page-header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mobile menu toggle button (if needed) */
+.navbar-toggler {
+    border: none;
+    padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
